@@ -1,16 +1,16 @@
-package Homework.Lesson10;
+package Opgave;
 
 import java.util.Scanner;
 
 //Superklasse: Pet
-class Pet {
+public class Pet {
     protected String name;
 
     public Pet (String name) {
         this.name = name;
     }
 
-    public String makeSound(){
+    public String makeSound() {
         return "Pet sound";
     }
     @Override
@@ -18,18 +18,3 @@ class Pet {
         return "Pet: " + name;
     }
 }
-        //Subklasse: dog
-        class dog extends Pet {
-            public dog (String name)
-        super(name);
-        }
-
-        @Override
-        public String makeSound() {
-            return "Meow"
-        }
-
-        @Override
-        public String toString() {
-            return "Cat: " + name + "Says: " + makeSound:
-        }
